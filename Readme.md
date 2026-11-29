@@ -1,8 +1,13 @@
 title: AI Autonomous Task AssistantII
+
 emoji: 👁
+
 colorFrom: pink
+
 colorTo: yellow
+
 sdk: static
+
 pinned: false
 
 
